@@ -9,7 +9,7 @@ Metallurgica features a data driven system for providing Chemical Compositions f
 This was made with modpack devs in mind.
 
 ## How Do I Add My Own?
-To add a composition to an Item you must create a file in: `data/{modid}/metallurgica_utilities/{filename}.json`
+To add a composition to an Item you must create a file in: `data/{modid}/metallurgica_utilities/compositions/{filename}.json`
 
 Within this file, it takes an `item` field as the identifier of the item to apply the composition to, and an `elements` field to specify the contained elements.
 
